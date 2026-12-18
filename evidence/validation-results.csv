@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Accept 24 records and write validated output.,24 records accepted; output contains 24 records.,PASS,evidence/local-validation.txt; pytest test_normal_sample_input_has_24_valid_records
+T02,Missing or empty input,Reject an empty input with a clear validation error.,Rejected: Input contains no records.,PASS,evidence/local-validation.txt; pytest test_empty_input_is_rejected
+T03,Constraint violation,Reject a negative duration_seconds value.,Rejected: duration_seconds must be zero or greater.,PASS,evidence/local-validation.txt; pytest test_negative_duration_is_rejected

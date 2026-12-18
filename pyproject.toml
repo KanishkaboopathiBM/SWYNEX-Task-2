@@ -1,0 +1,16 @@
+[project]
+name = "swynex-task-2-ci-tests"
+version = "1.0.0"
+description = "Simulated delivery pipeline validation and CI gates"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]

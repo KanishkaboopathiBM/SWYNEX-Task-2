@@ -1,0 +1,21 @@
+LOCAL VALIDATION EVIDENCE
+=========================
+Environment: Python 3.13.5, pytest 9.0.2
+
+Command: python -m pytest -v
+Observed result: 6 passed in 0.09s
+
+Command: python -m compileall -q src tests
+Observed result: completed successfully (exit code 0)
+
+Command: python src/validate_data.py data/original/practice-data.csv data/output/validated-output.csv
+Observed result: VALIDATION PASSED: 24 records written to data/output/validated-output.csv
+
+Output inspection:
+Observed result: 24 records in data/output/validated-output.csv
+
+Lint note:
+Ruff is configured as the GitHub Actions lint gate in .github/workflows/ci.yml.
+Ruff was not installed in this offline local execution environment, so no local
+Ruff pass is claimed. The hosted GitHub Actions run must confirm this gate after
+pushing the project to GitHub.
